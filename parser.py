@@ -79,7 +79,6 @@ items = list(client.search(
     region=config.get("region"),
     min_price=config.get("min_price"),
     max_price=config.get("max_price"),
-    delivery_only=config.get("delivery_only", False),
     limit=config.get("limit", 50),
 ))
 
