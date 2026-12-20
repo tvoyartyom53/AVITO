@@ -1,5 +1,1007 @@
 {
-  "updated_at": "2026-12-20 19:14:49",
-  "new_items": [],
-  "all_items": []
+  "updated_at": "2026-12-20 23:20:57",
+  "new_items": [
+    {
+      "id": 8401110895,
+      "title": "iPhone 15 Pro, 256 ГБ",
+      "price": 40990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_8401110895",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7968598499,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_7968598499",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192343014,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8192343014",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192714051,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8192714051",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8373478207,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8373478207",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160268348,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8160268348",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8256313289,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8256313289",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7923561586,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 39900,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_7923561586",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160255268,
+      "title": "iPhone 15 Pro Max, 1 ТБ, SIM + eSIM",
+      "price": 55490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_1_tb_sim_esim_8160255268",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8451910176,
+      "title": "iPhone 15, 128 ГБ",
+      "price": 32990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_8451910176",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8377329943,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8377329943",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8342923076,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 43490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8342923076",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8423500880,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8423500880",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8224538365,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8224538365",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192077769,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8192077769",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8352658727,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8352658727",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160824412,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8160824412",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8523168045,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8523168045",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8352031860,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8352031860",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8483038801,
+      "title": "iPhone 15 Pro Max, 1 ТБ, SIM + eSIM",
+      "price": 55490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_1_tb_sim_esim_8483038801",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160644733,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8160644733",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7923042526,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 55900,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_7923042526",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8426247138,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8426247138",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8407326537,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 48490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8407326537",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8441426337,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8441426337",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8480656968,
+      "title": "iPhone 15 Pro, 256 ГБ, 2 SIM",
+      "price": 43990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_2_sim_8480656968",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8575909594,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8575909594",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8288147345,
+      "title": "iPhone 15, 512 ГБ, 2 SIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_2_sim_8288147345",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8285628121,
+      "title": "iPhone 15, 256 ГБ, 2 SIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_2_sim_8285628121",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8491466964,
+      "title": "iPhone 15 Pro, 1 ТБ, 2 SIM",
+      "price": 49990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_2_sim_8491466964",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8504520972,
+      "title": "iPhone 15 Pro, 128 ГБ, eSIM",
+      "price": 39990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_esim_8504520972",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8380199797,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8380199797",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8375754108,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8375754108",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8367891781,
+      "title": "iPhone 15, 512 ГБ, 2 SIM",
+      "price": 39490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_2_sim_8367891781",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8288014019,
+      "title": "iPhone 15 Pro Max, 512 ГБ, SIM + eSIM",
+      "price": 51990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_512_gb_sim_esim_8288014019",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8343591049,
+      "title": "iPhone 15 Pro, 128 ГБ, SIM + eSIM",
+      "price": 42990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_sim_esim_8343591049",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8452610400,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8452610400",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8415273587,
+      "title": "iPhone 15, 256 ГБ, 2 SIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_2_sim_8415273587",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192609557,
+      "title": "iPhone 15 Pro Max, 512 ГБ, SIM + eSIM",
+      "price": 51990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_512_gb_sim_esim_8192609557",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8456143344,
+      "title": "iPhone 15 Pro, 128 ГБ, 1 SIM",
+      "price": 42490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_1_sim_8456143344",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8379088057,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 50999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8379088057",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8470634796,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8470634796",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8428454640,
+      "title": "iPhone 15, 128 ГБ, 2 SIM",
+      "price": 29990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_2_sim_8428454640",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8482274661,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8482274661",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8607094227,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8607094227",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8260666246,
+      "title": "iPhone 15 Pro, 1 ТБ, 2 SIM",
+      "price": 49990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_2_sim_8260666246",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8362203962,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8362203962",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8343437760,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 48490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8343437760",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8306527534,
+      "title": "iPhone 15 Pro, 1 ТБ, SIM + eSIM",
+      "price": 49490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_sim_esim_8306527534",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8416209592,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8416209592",
+      "published_at": null,
+      "is_new": true
+    }
+  ],
+  "all_items": [
+    {
+      "id": 8401110895,
+      "title": "iPhone 15 Pro, 256 ГБ",
+      "price": 40990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_8401110895",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7968598499,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_7968598499",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192343014,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8192343014",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192714051,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8192714051",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8373478207,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8373478207",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160268348,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8160268348",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8256313289,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8256313289",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7923561586,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 39900,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_7923561586",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160255268,
+      "title": "iPhone 15 Pro Max, 1 ТБ, SIM + eSIM",
+      "price": 55490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_1_tb_sim_esim_8160255268",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8451910176,
+      "title": "iPhone 15, 128 ГБ",
+      "price": 32990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_8451910176",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8377329943,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8377329943",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8342923076,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 43490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8342923076",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8423500880,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8423500880",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8224538365,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8224538365",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192077769,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8192077769",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8352658727,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8352658727",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160824412,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8160824412",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8523168045,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8523168045",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8352031860,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8352031860",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8483038801,
+      "title": "iPhone 15 Pro Max, 1 ТБ, SIM + eSIM",
+      "price": 55490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_1_tb_sim_esim_8483038801",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8160644733,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8160644733",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 7923042526,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 55900,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_7923042526",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8426247138,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 47990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8426247138",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8407326537,
+      "title": "iPhone 15 Pro Max, 256 ГБ, SIM + eSIM",
+      "price": 48490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_256_gb_sim_esim_8407326537",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8441426337,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8441426337",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8480656968,
+      "title": "iPhone 15 Pro, 256 ГБ, 2 SIM",
+      "price": 43990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_2_sim_8480656968",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8575909594,
+      "title": "iPhone 15, 512 ГБ, SIM + eSIM",
+      "price": 38999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_sim_esim_8575909594",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8288147345,
+      "title": "iPhone 15, 512 ГБ, 2 SIM",
+      "price": 38990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_2_sim_8288147345",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8285628121,
+      "title": "iPhone 15, 256 ГБ, 2 SIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_2_sim_8285628121",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8491466964,
+      "title": "iPhone 15 Pro, 1 ТБ, 2 SIM",
+      "price": 49990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_2_sim_8491466964",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8504520972,
+      "title": "iPhone 15 Pro, 128 ГБ, eSIM",
+      "price": 39990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_esim_8504520972",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8380199797,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8380199797",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8375754108,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8375754108",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8367891781,
+      "title": "iPhone 15, 512 ГБ, 2 SIM",
+      "price": 39490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_512_gb_2_sim_8367891781",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8288014019,
+      "title": "iPhone 15 Pro Max, 512 ГБ, SIM + eSIM",
+      "price": 51990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_512_gb_sim_esim_8288014019",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8343591049,
+      "title": "iPhone 15 Pro, 128 ГБ, SIM + eSIM",
+      "price": 42990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_sim_esim_8343591049",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8452610400,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8452610400",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8415273587,
+      "title": "iPhone 15, 256 ГБ, 2 SIM",
+      "price": 36990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_2_sim_8415273587",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8192609557,
+      "title": "iPhone 15 Pro Max, 512 ГБ, SIM + eSIM",
+      "price": 51990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_max_512_gb_sim_esim_8192609557",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8456143344,
+      "title": "iPhone 15 Pro, 128 ГБ, 1 SIM",
+      "price": 42490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_128_gb_1_sim_8456143344",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8379088057,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 50999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8379088057",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8470634796,
+      "title": "iPhone 15 Plus, 256 ГБ, SIM + eSIM",
+      "price": 34990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_256_gb_sim_esim_8470634796",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8428454640,
+      "title": "iPhone 15, 128 ГБ, 2 SIM",
+      "price": 29990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_2_sim_8428454640",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8482274661,
+      "title": "iPhone 15 Plus, 512 ГБ, SIM + eSIM",
+      "price": 35990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_plus_512_gb_sim_esim_8482274661",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8607094227,
+      "title": "iPhone 15, 256 ГБ, SIM + eSIM",
+      "price": 36999,
+      "city": "жилой район Марьинский Парк",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_256_gb_sim_esim_8607094227",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8260666246,
+      "title": "iPhone 15 Pro, 1 ТБ, 2 SIM",
+      "price": 49990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_2_sim_8260666246",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8362203962,
+      "title": "iPhone 15 Pro, 256 ГБ, SIM + eSIM",
+      "price": 44990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_256_gb_sim_esim_8362203962",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8343437760,
+      "title": "iPhone 15 Pro, 512 ГБ, SIM + eSIM",
+      "price": 48490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_512_gb_sim_esim_8343437760",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8306527534,
+      "title": "iPhone 15 Pro, 1 ТБ, SIM + eSIM",
+      "price": 49490,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_pro_1_tb_sim_esim_8306527534",
+      "published_at": null,
+      "is_new": true
+    },
+    {
+      "id": 8416209592,
+      "title": "iPhone 15, 128 ГБ, SIM + eSIM",
+      "price": 33990,
+      "city": "Москва",
+      "delivery": false,
+      "url": "https://www.avito.ru/moskva/telefony/iphone_15_128_gb_sim_esim_8416209592",
+      "published_at": null,
+      "is_new": true
+    }
+  ]
 }
